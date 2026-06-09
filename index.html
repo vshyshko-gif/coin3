@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Watch & Earn</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #ffffff;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    padding: 20px;
+  }
+  .card {
+    background: #ffffff;
+    border: 2px solid #000000;
+    border-radius: 16px;
+    padding: 24px 22px;
+    max-width: 300px;
+    width: 100%;
+    text-align: center;
+    box-shadow: 0 6px 24px rgba(0, 0, 0, 0.08);
+  }
+  .check {
+    width: 48px;
+    height: 48px;
+    margin: 0 auto 14px;
+    background: #22c55e;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 12px rgba(34, 197, 94, 0.35);
+  }
+  .check svg {
+    width: 26px;
+    height: 26px;
+    stroke: #ffffff;
+    stroke-width: 3.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    fill: none;
+  }
+  .title {
+    font-size: 16px;
+    font-weight: 600;
+    color: #1a1a1a;
+    margin-bottom: 18px;
+    line-height: 1.35;
+  }
+  .btn {
+    background: #e63946;
+    color: #ffffff;
+    border: none;
+    border-radius: 10px;
+    padding: 11px 24px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    width: 100%;
+    transition: background 0.2s ease, transform 0.1s ease;
+  }
+  .btn:hover { background: #d62836; }
+  .btn:active { transform: scale(0.98); }
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="check">
+      <svg viewBox="0 0 24 24"><polyline points="5,12 10,17 19,7"/></svg>
+    </div>
+    <h1 class="title">Watch videos — collect rewards right now!</h1>
+    <button class="btn">Start watching</button>
+  </div>
+</body>
+</html>
